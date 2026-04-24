@@ -67,7 +67,7 @@ It allows users to:
 |------|-----------|
 | Frontend | React 18 |
 | Build Tool | Vite |
-| Styling | CSS / Tailwind (if used) |
+| Styling | CSS / Tailwind|
 | API | NewsAPI |
 | State Management | React Hooks (useState, useEffect) |
 
